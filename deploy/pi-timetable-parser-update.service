@@ -1,0 +1,14 @@
+[Unit]
+Description=Check for a compatible pycomcigan update
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/pi-timetable
+ExecStart=/opt/pi-timetable/.venv/bin/python -B -m dashboard.parser_update
+TimeoutStartSec=5min
+NoNewPrivileges=yes
+ProtectSystem=full
+PrivateTmp=yes
+UMask=0077

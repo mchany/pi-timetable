@@ -1,0 +1,5 @@
+Pillow>=10,<14
+neispy==5.0.2
+packaging>=23
+pycomcigan==1.4.10
+pyserial==3.5

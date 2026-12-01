@@ -1,0 +1,5 @@
+[Desktop Entry]
+Name=Pi Timetable
+Comment=Show the weekly timetable on the DSI display
+Exec=/usr/local/bin/pi-timetable-session
+Type=Application
