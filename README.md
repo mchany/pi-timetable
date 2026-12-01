@@ -8,6 +8,8 @@
 - Raspberry Pi Touch Display (1세대, 7인치)
 - DietPi v10.9.3
 
+이 외 의존성 요구사항: [requirements.txt](requirements.txt)
+
 ## 설치와 사용
 
 DSI 화면을 연결한 Pi에 이 폴더를 복사한 뒤, 폴더 안에서 실행합니다. `dietpi`는 앱을 자동 실행할 기존 일반 사용자 계정입니다.
