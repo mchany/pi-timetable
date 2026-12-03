@@ -1,5 +1,8 @@
 # Pi Timetable
 
+![Raspberry Pi](https://img.shields.io/badge/raspberrypi-%23A22846.svg?style=for-the-badge&logo=raspberrypi&logoColor=white)
+![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=white)
+
 라즈베리파이를 이용해 날씨, 학교 시간표, 급식을 7인치 화면에 띄우는 단말기입니다.
 
 ## 기기 환경
